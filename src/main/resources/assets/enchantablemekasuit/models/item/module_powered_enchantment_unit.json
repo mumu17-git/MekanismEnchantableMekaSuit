@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "enchantablemekasuit:item/module_powered_enchantment_unit"
+  }
+}

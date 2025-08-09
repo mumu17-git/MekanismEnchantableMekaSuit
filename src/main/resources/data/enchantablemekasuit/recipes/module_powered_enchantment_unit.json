@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RLR",
+    "RMR",
+    "PPP"
+  ],
+  "key": {
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    },
+    "R": {
+      "item": "mekanism:alloy_reinforced"
+    },
+    "P": {
+      "item": "mekanism:pellet_polonium"
+    },
+    "M": {
+      "item": "mekanism:module_base"
+    }
+  },
+  "result": {
+    "item": "enchantablemekasuit:module_powered_enchantment_unit",
+    "count": 1
+  }
+}
